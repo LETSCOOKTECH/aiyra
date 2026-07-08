@@ -1,0 +1,1 @@
+// Scaffolded golden mission

@@ -1,0 +1,21 @@
+.ui-panel {
+  background-color: var(--bg-panel);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.ui-panel-header {
+  padding: var(--space-3) var(--space-4);
+  font-weight: 600;
+  font-size: var(--font-size-sm);
+  border-bottom: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface);
+}
+
+.ui-panel-content {
+  padding: var(--space-4);
+  flex: 1;
+  overflow-y: auto;
+}

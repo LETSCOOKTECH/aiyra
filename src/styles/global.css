@@ -1,0 +1,25 @@
+@import "./theme.css";
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  font-family: var(--font-family);
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  overflow: hidden;
+}
+
+a {
+  color: var(--primary-base);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

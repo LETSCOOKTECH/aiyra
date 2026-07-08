@@ -1,0 +1,56 @@
+.trace-shell {
+  width: 300px;
+  background-color: var(--bg-surface);
+  border-left: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+}
+
+.trace-header {
+  padding: var(--space-4);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.trace-header h3 {
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  margin: 0;
+}
+
+.trace-content {
+  flex: 1;
+  padding: var(--space-2);
+  overflow-y: auto;
+}
+
+.trace-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.trace-item {
+  padding: var(--space-2);
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: var(--font-size-xs);
+  font-family: monospace;
+  display: flex;
+  flex-direction: column;
+}
+
+.trace-time {
+  color: var(--text-muted);
+  margin-bottom: var(--space-1);
+}
+
+.trace-message {
+  color: var(--text-primary);
+}
+
+.trace-item.level-error .trace-message {
+  color: var(--danger-base);
+}
+
+.trace-item.level-warn .trace-message {
+  color: var(--warning-base);
+}

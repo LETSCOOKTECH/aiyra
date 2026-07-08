@@ -1,0 +1,39 @@
+.aiyra-status-bar {
+  height: 32px;
+  background-color: var(--primary-base);
+  color: var(--primary-text);
+  display: flex;
+  align-items: center;
+  padding: 0 var(--space-4);
+  font-size: var(--font-size-xs);
+}
+
+.status-item {
+  display: flex;
+  align-items: center;
+  margin-right: var(--space-5);
+}
+
+.status-item.status-right {
+  margin-left: auto;
+  margin-right: 0;
+}
+
+.status-indicator {
+  margin-left: var(--space-1);
+  font-weight: 600;
+}
+
+.status-ok {
+  color: #a7f3d0; /* light emerald */
+}
+
+.status-error {
+  color: #fecaca; /* light red */
+}
+
+.status-value {
+  text-transform: capitalize;
+  margin-left: var(--space-1);
+  font-weight: 600;
+}

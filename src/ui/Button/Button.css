@@ -1,0 +1,64 @@
+.ui-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  font-family: var(--font-family);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.ui-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Sizes */
+.ui-button.size-sm {
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--font-size-xs);
+}
+
+.ui-button.size-md {
+  padding: var(--space-2) var(--space-4);
+  font-size: var(--font-size-sm);
+}
+
+.ui-button.size-lg {
+  padding: var(--space-3) var(--space-5);
+  font-size: var(--font-size-md);
+}
+
+/* Variants */
+.ui-button.variant-primary {
+  background-color: var(--primary-base);
+  color: var(--primary-text);
+}
+.ui-button.variant-primary:hover:not(:disabled) {
+  background-color: var(--primary-hover);
+}
+
+.ui-button.variant-secondary {
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  border-color: var(--border-strong);
+}
+.ui-button.variant-secondary:hover:not(:disabled) {
+  background-color: var(--bg-surface-hover);
+}
+
+.ui-button.variant-ghost {
+  background-color: transparent;
+  color: var(--text-primary);
+}
+.ui-button.variant-ghost:hover:not(:disabled) {
+  background-color: var(--bg-surface-hover);
+}
+
+.ui-button.variant-danger {
+  background-color: var(--danger-base);
+  color: white;
+}
